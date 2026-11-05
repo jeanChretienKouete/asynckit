@@ -1,0 +1,28 @@
+{
+  "name": "asynckit",
+  "version": "1.0.0",
+  "description": "A compact, portable Spec Driven Development kit for coding agents.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.11"
+  },
+  "bin": {
+    "asynckit": "bin/asynckit.mjs"
+  },
+  "files": [
+    "bin",
+    "src",
+    "assets",
+    "README.md",
+    "LICENSE",
+    "docs"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "test:unit": "node --test test/unit.test.mjs",
+    "test:integration": "node --test test/integration.test.mjs",
+    "test:e2e": "node --test test/e2e.test.mjs",
+    "test:coverage": "node --test --experimental-test-coverage test/*.test.mjs"
+  }
+}
